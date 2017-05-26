@@ -1,8 +1,6 @@
 
 Please read the general instructions on [How to Use CommsChampion Tools](https://github.com/arobenko/comms_champion/wiki/How-to-Use-CommsChampion-Tools) first.
 
-# Viewing Traffic Between Client and Broker
-
 Click on <img src="https://github.com/arobenko/comms_champion/raw/master/comms_champion/app/cc_view/src/image/plugin_edit.png" width=20> to select and/or configure the plugins.
 
 ![select plugins](https://github.com/arobenko/archive/raw/master/mqtt/wiki/proxy/1.png)
